@@ -9,8 +9,8 @@
 Требуется Node.js 22.15 или новее.
 
 ```bash
-git clone https://github.com/msbezrukova12-maker/web-tests-student.git
-cd web-tests-student
+git clone https://github.com/msbezrukova12-maker/web-tests-student-practice13.git
+cd web-tests-student-practice13
 npm ci
 npx playwright install chromium
 cp .env.example .env
@@ -51,5 +51,5 @@ npm run report
 - [Первая практика](docs/01-first-test.md)
 - [Практика по архитектуре](docs/02-architecture.md)
 - [Лабораторная работа](docs/03-laboratory.md)
-- [Ссылка на форк](https://github.com/msbezrukova12-maker/web-tests-student)
+- [Ссылка на репозиторий практики](https://github.com/msbezrukova12-maker/web-tests-student-practice13)
 - [Таблица практики](https://docs.google.com/spreadsheets/d/1QeXAQbh66k6lQUK_89-IaOyZE16-TndbszdNvIy-VGA/edit?gid=0#gid=0)
