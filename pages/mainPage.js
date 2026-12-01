@@ -4,7 +4,7 @@ export class MainPage extends BasePage {
   constructor(page) {
     super(page);
     this.loginButton = page.locator('[data-marker="login-button-desktop"]');
-    this.profileLink = page.getByText('Профиль', { exact: true });
+    this.profileLink = page.getByRole('link', { name: 'Профиль и настройки', exact: true });
   }
 
   async openLogin() {
